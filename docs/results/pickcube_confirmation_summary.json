@@ -1,0 +1,175 @@
+{
+  "protocol_id": "pickcube_confirmation_v1",
+  "step": 5000,
+  "train_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "eval_seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010,
+    20011,
+    20012,
+    20013,
+    20014,
+    20015,
+    20016,
+    20017,
+    20018,
+    20019,
+    20020,
+    20021,
+    20022,
+    20023,
+    20024,
+    20025,
+    20026,
+    20027,
+    20028,
+    20029,
+    20030,
+    20031,
+    20032,
+    20033,
+    20034,
+    20035,
+    20036,
+    20037,
+    20038,
+    20039,
+    20040,
+    20041,
+    20042,
+    20043,
+    20044,
+    20045,
+    20046,
+    20047,
+    20048,
+    20049
+  ],
+  "summary": {
+    "scratch": {
+      "rates": [
+        0.1,
+        0.24,
+        0.08
+      ],
+      "mean": 0.14,
+      "min": 0.08,
+      "max": 0.24,
+      "confirmation_minus_original_pp": [
+        0.0,
+        20.0,
+        2.0
+      ],
+      "mean_confirmation_minus_original_pp": 7.3333333333
+    },
+    "panda_compute": {
+      "rates": [
+        0.52,
+        0.42,
+        0.48
+      ],
+      "mean": 0.473333333333,
+      "min": 0.42,
+      "max": 0.52,
+      "confirmation_minus_original_pp": [
+        22.0,
+        10.0,
+        10.0
+      ],
+      "mean_confirmation_minus_original_pp": 14.0
+    },
+    "random": {
+      "rates": [
+        0.92,
+        0.88,
+        0.88
+      ],
+      "mean": 0.893333333333,
+      "min": 0.88,
+      "max": 0.92,
+      "confirmation_minus_original_pp": [
+        12.0,
+        16.0,
+        12.0
+      ],
+      "mean_confirmation_minus_original_pp": 13.3333333333
+    },
+    "closest_dtw": {
+      "rates": [
+        0.84,
+        0.84,
+        0.82
+      ],
+      "mean": 0.833333333333,
+      "min": 0.82,
+      "max": 0.84,
+      "confirmation_minus_original_pp": [
+        8.0,
+        12.0,
+        8.0
+      ],
+      "mean_confirmation_minus_original_pp": 9.3333333333
+    },
+    "coverage": {
+      "rates": [
+        0.86,
+        0.8,
+        0.68
+      ],
+      "mean": 0.78,
+      "min": 0.68,
+      "max": 0.86,
+      "confirmation_minus_original_pp": [
+        20.0,
+        10.0,
+        -4.0
+      ],
+      "mean_confirmation_minus_original_pp": 8.6666666667
+    },
+    "dtw_shortlist_random": {
+      "rates": [
+        0.72,
+        0.7,
+        0.78
+      ],
+      "mean": 0.733333333333,
+      "min": 0.7,
+      "max": 0.78,
+      "confirmation_minus_original_pp": [
+        4.0,
+        -8.0,
+        -6.0
+      ],
+      "mean_confirmation_minus_original_pp": -3.3333333333
+    },
+    "dtw_shortlist_coverage": {
+      "rates": [
+        0.76,
+        0.8,
+        0.78
+      ],
+      "mean": 0.78,
+      "min": 0.76,
+      "max": 0.8,
+      "confirmation_minus_original_pp": [
+        -4.0,
+        16.0,
+        4.0
+      ],
+      "mean_confirmation_minus_original_pp": 5.3333333333
+    }
+  }
+}

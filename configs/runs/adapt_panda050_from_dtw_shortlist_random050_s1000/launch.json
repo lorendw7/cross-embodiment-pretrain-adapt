@@ -1,0 +1,95 @@
+{
+  "dataset_root": "/workspace/datasets/mix_panda050_xarm6000_s0",
+  "dataset_features": {
+    "observation.state": [
+      7
+    ],
+    "observation.environment_state": [
+      24
+    ],
+    "action": [
+      7
+    ],
+    "timestamp": [
+      1
+    ],
+    "frame_index": [
+      1
+    ],
+    "episode_index": [
+      1
+    ],
+    "index": [
+      1
+    ],
+    "task_index": [
+      1
+    ]
+  },
+  "args": {
+    "dataset_root": "/workspace/datasets/mix_panda050_xarm6000_s0",
+    "repo_id": null,
+    "run_name": "adapt_panda050_from_dtw_shortlist_random050_s1000",
+    "runs_dir": "/workspace/runs",
+    "steps": 5000,
+    "batch_size": 64,
+    "seed": 1000,
+    "horizon": 16,
+    "n_action_steps": 8,
+    "n_obs_steps": 2,
+    "lr": 0.0001,
+    "init_checkpoint": "/workspace/runs/pretrain_xarm6_dtw_shortlist_random050_s1000/lerobot/checkpoints/020000/pretrained_model",
+    "save_freq": 5000,
+    "log_freq": 100,
+    "num_workers": 4,
+    "resume": false,
+    "overwrite": false,
+    "dry_run": false
+  },
+  "drop_n_last_frames": 7,
+  "command": [
+    "/workspace/.venv/bin/lerobot-train",
+    "--dataset.repo_id",
+    "local/mix_panda050_xarm6000_s0",
+    "--dataset.root",
+    "/workspace/datasets/mix_panda050_xarm6000_s0",
+    "--policy.path",
+    "/workspace/runs/pretrain_xarm6_dtw_shortlist_random050_s1000/lerobot/checkpoints/020000/pretrained_model",
+    "--policy.device",
+    "cuda",
+    "--policy.push_to_hub",
+    "false",
+    "--policy.horizon",
+    "16",
+    "--policy.n_action_steps",
+    "8",
+    "--policy.n_obs_steps",
+    "2",
+    "--policy.drop_n_last_frames",
+    "7",
+    "--policy.optimizer_lr",
+    "0.0001",
+    "--output_dir",
+    "/workspace/runs/adapt_panda050_from_dtw_shortlist_random050_s1000/lerobot",
+    "--job_name",
+    "adapt_panda050_from_dtw_shortlist_random050_s1000",
+    "--steps",
+    "5000",
+    "--batch_size",
+    "64",
+    "--seed",
+    "1000",
+    "--save_freq",
+    "5000",
+    "--log_freq",
+    "100",
+    "--num_workers",
+    "4",
+    "--env_eval_freq",
+    "0",
+    "--eval_steps",
+    "0",
+    "--wandb.enable",
+    "false"
+  ]
+}

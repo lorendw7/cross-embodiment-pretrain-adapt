@@ -1,0 +1,234 @@
+{
+  "step": 5000,
+  "train_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "eval_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007,
+    10008,
+    10009,
+    10010,
+    10011,
+    10012,
+    10013,
+    10014,
+    10015,
+    10016,
+    10017,
+    10018,
+    10019,
+    10020,
+    10021,
+    10022,
+    10023,
+    10024,
+    10025,
+    10026,
+    10027,
+    10028,
+    10029,
+    10030,
+    10031,
+    10032,
+    10033,
+    10034,
+    10035,
+    10036,
+    10037,
+    10038,
+    10039,
+    10040,
+    10041,
+    10042,
+    10043,
+    10044,
+    10045,
+    10046,
+    10047,
+    10048,
+    10049
+  ],
+  "summary": {
+    "scratch": {
+      "rates": [
+        0.1,
+        0.04,
+        0.06
+      ],
+      "mean": 0.066666666667,
+      "min": 0.04,
+      "max": 0.1
+    },
+    "random": {
+      "rates": [
+        0.8,
+        0.72,
+        0.76
+      ],
+      "mean": 0.76,
+      "min": 0.72,
+      "max": 0.8
+    },
+    "closest_dtw": {
+      "rates": [
+        0.76,
+        0.72,
+        0.74
+      ],
+      "mean": 0.74,
+      "min": 0.72,
+      "max": 0.76
+    },
+    "coverage": {
+      "rates": [
+        0.66,
+        0.7,
+        0.72
+      ],
+      "mean": 0.693333333333,
+      "min": 0.66,
+      "max": 0.72
+    },
+    "panda_compute": {
+      "rates": [
+        0.3,
+        0.32,
+        0.38
+      ],
+      "mean": 0.333333333333,
+      "min": 0.3,
+      "max": 0.38
+    },
+    "dtw_shortlist_random": {
+      "rates": [
+        0.68,
+        0.78,
+        0.84
+      ],
+      "mean": 0.766666666667,
+      "min": 0.68,
+      "max": 0.84
+    },
+    "dtw_shortlist_coverage": {
+      "rates": [
+        0.8,
+        0.64,
+        0.74
+      ],
+      "mean": 0.726666666667,
+      "min": 0.64,
+      "max": 0.8
+    },
+    "random_seed1": {
+      "rates": [
+        0.76,
+        0.72,
+        0.66
+      ],
+      "mean": 0.713333333333,
+      "min": 0.66,
+      "max": 0.76
+    },
+    "random_seed2": {
+      "rates": [
+        0.7,
+        0.72,
+        0.62
+      ],
+      "mean": 0.68,
+      "min": 0.62,
+      "max": 0.72
+    }
+  },
+  "random_subset_robustness": {
+    "means": {
+      "random": 0.76,
+      "random_seed1": 0.713333333333,
+      "random_seed2": 0.68
+    },
+    "spread_pp": 8.0
+  },
+  "paired_differences_pp": {
+    "random_minus_scratch": {
+      "values_pp": [
+        70.0,
+        68.0,
+        70.0
+      ],
+      "mean_pp": 69.3333333333
+    },
+    "closest_dtw_minus_scratch": {
+      "values_pp": [
+        66.0,
+        68.0,
+        68.0
+      ],
+      "mean_pp": 67.3333333333
+    },
+    "coverage_minus_scratch": {
+      "values_pp": [
+        56.0,
+        66.0,
+        66.0
+      ],
+      "mean_pp": 62.6666666667
+    },
+    "closest_dtw_minus_random": {
+      "values_pp": [
+        -4.0,
+        0.0,
+        -2.0
+      ],
+      "mean_pp": -2.0
+    },
+    "coverage_minus_random": {
+      "values_pp": [
+        -14.0,
+        -2.0,
+        -4.0
+      ],
+      "mean_pp": -6.6666666667
+    },
+    "panda_compute_minus_scratch": {
+      "values_pp": [
+        20.0,
+        28.0,
+        32.0
+      ],
+      "mean_pp": 26.6666666667
+    },
+    "random_minus_panda_compute": {
+      "values_pp": [
+        50.0,
+        40.0,
+        38.0
+      ],
+      "mean_pp": 42.6666666667
+    },
+    "closest_dtw_minus_panda_compute": {
+      "values_pp": [
+        46.0,
+        40.0,
+        36.0
+      ],
+      "mean_pp": 40.6666666667
+    },
+    "coverage_minus_panda_compute": {
+      "values_pp": [
+        36.0,
+        38.0,
+        34.0
+      ],
+      "mean_pp": 36.0
+    }
+  }
+}

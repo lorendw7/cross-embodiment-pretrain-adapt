@@ -1,0 +1,28 @@
+{
+  "protocol_id": "pickcube_confirmation_v1",
+  "frozen_at": "2026-09-17T22:45:02+08:00",
+  "task": "pickcube",
+  "robot": "panda",
+  "conditions": [
+    "scratch",
+    "panda_compute",
+    "random",
+    "closest_dtw",
+    "coverage",
+    "dtw_shortlist_random",
+    "dtw_shortlist_coverage"
+  ],
+  "train_seeds": [
+    1000,
+    1001,
+    1002
+  ],
+  "evaluation_seed_start": 20000,
+  "evaluation_episodes": 50,
+  "evaluation_seed_end_inclusive": 20049,
+  "max_steps": 100,
+  "torch_seed": 0,
+  "original_evaluation_seed_start": 10000,
+  "original_evaluation_seed_end_inclusive": 10049,
+  "interpretation": "Independent same-distribution confirmation; not out-of-distribution evaluation."
+}

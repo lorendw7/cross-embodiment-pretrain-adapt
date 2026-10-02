@@ -1,0 +1,95 @@
+{
+  "dataset_root": "/workspace/datasets/pushcube_panda050",
+  "dataset_features": {
+    "observation.state": [
+      7
+    ],
+    "observation.environment_state": [
+      17
+    ],
+    "action": [
+      7
+    ],
+    "timestamp": [
+      1
+    ],
+    "frame_index": [
+      1
+    ],
+    "episode_index": [
+      1
+    ],
+    "index": [
+      1
+    ],
+    "task_index": [
+      1
+    ]
+  },
+  "args": {
+    "dataset_root": "/workspace/datasets/pushcube_panda050",
+    "repo_id": null,
+    "run_name": "pushcube_adapt_panda050_from_random050_s1002",
+    "runs_dir": "/workspace/runs",
+    "steps": 5000,
+    "batch_size": 64,
+    "seed": 1002,
+    "horizon": 16,
+    "n_action_steps": 8,
+    "n_obs_steps": 2,
+    "lr": 0.0001,
+    "init_checkpoint": "/workspace/runs/pushcube_pretrain_xarm6_random050_s1002/lerobot/checkpoints/020000/pretrained_model",
+    "save_freq": 5000,
+    "log_freq": 100,
+    "num_workers": 4,
+    "resume": false,
+    "overwrite": false,
+    "dry_run": false
+  },
+  "drop_n_last_frames": 7,
+  "command": [
+    "/workspace/.venv/bin/lerobot-train",
+    "--dataset.repo_id",
+    "local/pushcube_panda050",
+    "--dataset.root",
+    "/workspace/datasets/pushcube_panda050",
+    "--policy.path",
+    "/workspace/runs/pushcube_pretrain_xarm6_random050_s1002/lerobot/checkpoints/020000/pretrained_model",
+    "--policy.device",
+    "cuda",
+    "--policy.push_to_hub",
+    "false",
+    "--policy.horizon",
+    "16",
+    "--policy.n_action_steps",
+    "8",
+    "--policy.n_obs_steps",
+    "2",
+    "--policy.drop_n_last_frames",
+    "7",
+    "--policy.optimizer_lr",
+    "0.0001",
+    "--output_dir",
+    "/workspace/runs/pushcube_adapt_panda050_from_random050_s1002/lerobot",
+    "--job_name",
+    "pushcube_adapt_panda050_from_random050_s1002",
+    "--steps",
+    "5000",
+    "--batch_size",
+    "64",
+    "--seed",
+    "1002",
+    "--save_freq",
+    "5000",
+    "--log_freq",
+    "100",
+    "--num_workers",
+    "4",
+    "--env_eval_freq",
+    "0",
+    "--eval_steps",
+    "0",
+    "--wandb.enable",
+    "false"
+  ]
+}
