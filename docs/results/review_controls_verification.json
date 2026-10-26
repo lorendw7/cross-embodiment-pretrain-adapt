@@ -1,0 +1,210 @@
+{
+  "status": "verified",
+  "contract": "36 raw evaluation files independently checked before deleting checkpoints",
+  "inputs": [
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1000_original_n50.json",
+      "sha256": "91db1b83f9b636c354fd48f265c0e0751866eaed495415fbbda445aa98935f26"
+    },
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1001_original_n50.json",
+      "sha256": "deced4ace8bd6070d3485d98888b0872a70e6048d1e1f14c80635e34807274bb"
+    },
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1002_original_n50.json",
+      "sha256": "59be439077840ea93df4dd4e816e79ddda2efb9dbc9c36380655f25537f1c1bd"
+    },
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1000_confirmation_n50.json",
+      "sha256": "f74b2981badfb33d58b1c44d02ea7f6c54157e52f3085192017985e2bda82f77"
+    },
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1001_confirmation_n50.json",
+      "sha256": "a3ba1b7d3691bc969776505b59273c8e4be509cf609516f5b7a3a9836f55c9d0"
+    },
+    {
+      "path": "docs/results/evals/review_pickcube_panda_disjoint_s1002_confirmation_n50.json",
+      "sha256": "b7ff274986a48d9fd6d4cec5410412c60691f1bfe4e06c8f11341e5e288fe4df"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step005000_n20.json",
+      "sha256": "6b87938f9dadd382d9cbabc943154ecf9e352106d134615561bcf7a735c8aab4"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step010000_n20.json",
+      "sha256": "af0a94ca08780beddf225640d4ee289306ac354084a3536512f9c69a6011d3f6"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step015000_n20.json",
+      "sha256": "1a2078b1ee1aa0df3daf078ded818dcda7b3c925e63d01757b2ef8ace71a70a5"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step020000_n20.json",
+      "sha256": "d8978f7d91d4c2a09431d0ba63bdbf0e0fe8b606591ee6679a0f1eeacf45c9f5"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step025000_n20.json",
+      "sha256": "0f8b798094db85bfa6e70b66ee8eb32792e532636fa3bff3ab9f12a2131831cf"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1000_step025000_n50.json",
+      "sha256": "bf22b5b50ef5f9b0b798d33b7d8d939eac3cd0338d025726c1eff78e29e47bfd"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1000_step001000_n20.json",
+      "sha256": "f301c88ca5806b3bc10d1f20238ccb3f60f2b8eea09832020395f71042f87c5b"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1000_step003000_n20.json",
+      "sha256": "f64a386f724a2d0e42ad0ca7aaeb7ab584f42da70dc3859e9b0a4f452cdb3d95"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1000_step005000_n20.json",
+      "sha256": "dea4fd29b8a68feaa709b14ad04bf514ff9a052174e14dfcbb5e48f6e8d4e5d2"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1000_step005000_n50.json",
+      "sha256": "7ebf73bee8b4158920433ae540a81bf27b6208b39ee0a085cbbb61fca651f50b"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step005000_n20.json",
+      "sha256": "8604bf20ec10d6d3df9116b73a21ed3ddbe2c834586a757619fb4867ef7a23f7"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step010000_n20.json",
+      "sha256": "dcfaa5b11459a49ebacc56101553c76ec629b690a282e1158ce07dd84ecd98b7"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step015000_n20.json",
+      "sha256": "9884ee038a696bdd789b80e0752ce9d74f470932a99a974b2a0ac085f862f7e3"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step020000_n20.json",
+      "sha256": "2bc61fe99f12906f6da59e28bca9480c2fc4b6d517d1517f3152e71465999ce4"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step025000_n20.json",
+      "sha256": "68d00db995473dc9f58551f4ec70fd9d78b2bcc4b8bd7f973cc1ddd60abde58d"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1001_step025000_n50.json",
+      "sha256": "9581cce05a6dff679fb61be4a809f16594dcc013bf259aa8147dc6e5dc2d87ed"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1001_step001000_n20.json",
+      "sha256": "c91a5d4ad5994a66d76a21f3fc32e75e4e36104e354e1ec92c46d117af2ee526"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1001_step003000_n20.json",
+      "sha256": "4feacec75c71a8a8f230b2d8765719bf0ad2dc7e528b928146ab69a2f6ba3b7d"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1001_step005000_n20.json",
+      "sha256": "17c684e2416882554e780a9e04eb502f0f77aed3db2187b7bfd9da660ce0ba51"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1001_step005000_n50.json",
+      "sha256": "42e36e1a2b16d3a044ee7b53797e98beda6072f5abbe28e4932819b2ae8212ae"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step005000_n20.json",
+      "sha256": "5871bdf9171333ad7d8579fba3b6ddea22af155d568efc309ae3d4a005e43a4a"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step010000_n20.json",
+      "sha256": "aaa4f36c2f76965f34fda94547a14139cd37530aa876dc96cfd8f8c940d6987d"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step015000_n20.json",
+      "sha256": "83dbf53e5604f13469e005112ede398647f05e4b73ee89ceb224f01446cc4dd4"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step020000_n20.json",
+      "sha256": "1da0b4aace65c42fec26009a0bfaabb294d2cce02c7796f2ae6c01ca5fc364ea"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step025000_n20.json",
+      "sha256": "97f7c6e5ac41b2fc689610d720e412a51930a5f2fd04d457e63f23cc326f17b8"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_uninterrupted_s1002_step025000_n50.json",
+      "sha256": "b58cfe43f094ec7eee4b4816dbf4bb1696c2137fb9b00e42af6cc52c95a26f18"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1002_step001000_n20.json",
+      "sha256": "255603f2fc9d5c5e1c794e1a67b201b93bb3c84914528614b52ce3283f3f37fa"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1002_step003000_n20.json",
+      "sha256": "a1b1e33d2d645a166bb156644c79597cd8ac4159df1a26e130104a4c5b87f5c5"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1002_step005000_n20.json",
+      "sha256": "69eace8a873c84f6f4249980ab493df4daa14cb9b57c12c82a6c8a7646a67c19"
+    },
+    {
+      "path": "docs/results/evals/review_pushcube_reset_s1002_step005000_n50.json",
+      "sha256": "8e0a69cdf7ecb25e1e71e3ab742844f46170d565f5937fa049090660f2f7c78c"
+    }
+  ],
+  "rates": {
+    "pickcube": {
+      "original": {
+        "1000": 0.7,
+        "1001": 0.66,
+        "1002": 0.72
+      },
+      "confirmation": {
+        "1000": 0.86,
+        "1001": 0.86,
+        "1002": 0.84
+      }
+    },
+    "pushcube_uninterrupted": {
+      "1000": {
+        "5000": 0.6,
+        "10000": 0.65,
+        "15000": 0.7,
+        "20000": 0.7,
+        "25000": 0.7,
+        "25000_n50": 0.66
+      },
+      "1001": {
+        "5000": 0.85,
+        "10000": 0.75,
+        "15000": 0.7,
+        "20000": 0.6,
+        "25000": 0.65,
+        "25000_n50": 0.62
+      },
+      "1002": {
+        "5000": 0.7,
+        "10000": 0.95,
+        "15000": 0.7,
+        "20000": 0.7,
+        "25000": 0.75,
+        "25000_n50": 0.68
+      }
+    },
+    "pushcube_reset": {
+      "1000": {
+        "1000": 0.7,
+        "3000": 0.75,
+        "5000": 0.7,
+        "5000_n50": 0.66
+      },
+      "1001": {
+        "1000": 0.7,
+        "3000": 0.75,
+        "5000": 0.75,
+        "5000_n50": 0.68
+      },
+      "1002": {
+        "1000": 0.8,
+        "3000": 0.7,
+        "5000": 0.7,
+        "5000_n50": 0.66
+      }
+    }
+  }
+}

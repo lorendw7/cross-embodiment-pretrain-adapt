@@ -17,10 +17,19 @@ for 5,000 updates. Seven conditions are evaluated across three training seeds.
 - The tested geometric selectors show no consistent advantage over Random.
   Additional Random subsets and the paired shortlist comparison expose
   variation in selector rankings.
+- A post-review, scene-matched disjoint Panda control reaches 69.3% and 85.3%
+  on the two PickCube evaluations, showing that additional scene coverage
+  explains most of the Random-XArm6 gain. XArm6 retains mean margins of 6.7
+  and 4.0 percentage points across the three paired seeds.
+- On PushCube, uninterrupted Panda-only training for 25,000 updates reaches
+  65.3%, while resetting the optimizer at 20,000 updates reaches 66.7%.
+  These controls do not support source-induced negative transfer.
 
 See [all results and their interpretation](RESULTS.md).
 
-![PickCube results across training seeds](docs/figures/pickcube_main_results.png)
+![Main results across tasks and training seeds](docs/figures/main_task_results.png)
+
+![Post-review diagnostic controls](docs/figures/review_controls.png)
 
 ## Reproduce the numbers
 
@@ -37,13 +46,16 @@ summaries and paired contrasts from the retained episode outcomes.
 Expected final line:
 
 ```text
-PASS: all packaged hashes match; 69 evaluations and contrasts from 63 primary evaluations reproduced.
+PASS: all packaged hashes match; 69 main-study and 36 control evaluations reproduced.
 ```
 
-The package contains 3,450 episode records, representing 48 adaptation
-checkpoints. The second PickCube evaluation reuses the primary checkpoints.
+The package contains 4,530 episode records: 3,450 from the main study and
+1,080 from the two controls. The main study represents 48 adaptation
+checkpoints; the second PickCube evaluation reuses the primary checkpoints.
 [Reproduction instructions](REPRODUCING.md) explain the environment, figures,
-training sources and data requirements.
+training sources and data requirements. The post-review controls are included
+under `docs/results/review_controls_*`, together with 36 independently verified
+evaluation files and their sanitized run configurations.
 
 ## Repository map
 
@@ -55,7 +67,8 @@ training sources and data requirements.
 | `docs/results/evals/` | Per-episode outcomes and evaluation settings |
 | `docs/results/` | Summaries, contrasts, fixed subset and split lists |
 | `docs/figures/` | Main result figures and Random-subset comparison |
-| `configs/runs/` | 90 retained training-stage configurations and preprocessing statistics |
+| `configs/runs/` | 90 retained main-study training-stage configurations and preprocessing statistics |
+| `configs/review_controls/` | 12 sanitized control-run records and checkpoint configurations |
 | `configs/datasets/` | 18 dataset metadata directories and selection provenance |
 | `scripts/` | Aggregation, plotting, selection, conversion, training and evaluation sources |
 | `MANIFEST.json` | SHA-256 hashes and evidence inventory |

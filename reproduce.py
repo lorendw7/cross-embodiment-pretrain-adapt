@@ -19,10 +19,14 @@ def main():
                  "pushcube_pretrain_adapt", "transfer_contrasts"):
         subprocess.run([sys.executable, str(ROOT / "scripts" / f"analyze_{name}.py")],
                        cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str(ROOT / "scripts/analyze_review_controls.py")],
+                   cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str(ROOT / "scripts/verify_review_control_results.py")],
+                   cwd=ROOT, check=True)
     for relative, expected in manifest["sha256"].items():
         if hashlib.sha256((ROOT / relative).read_bytes()).hexdigest() != expected:
             raise ValueError(f"Reproduction changed: {relative}")
-    print("PASS: all packaged hashes match; 69 evaluations and contrasts from 63 primary evaluations reproduced.")
+    print("PASS: all packaged hashes match; 69 main-study and 36 control evaluations reproduced.")
 
 
 if __name__ == "__main__":

@@ -23,6 +23,7 @@ Use a separate working copy after numerical verification:
 python -m pip install -r requirements-figures.txt
 python scripts/plot_pickcube_variability.py
 python scripts/plot_pushcube_pretrain_adapt.py
+python scripts/plot_review_controls.py
 ```
 
 Outputs are written to `docs/figures/`. Plotting requires NumPy and Matplotlib.
@@ -90,3 +91,29 @@ use a new output directory when reconstructing data.
 Launch Git hashes and timestamps were removed for anonymous review. Outcome
 rows, scene/training seeds and numerical configurations were retained.
 Contrast input hashes correspond to the sanitized evaluation files.
+
+## 5. Post-review controls
+
+This release includes two controls added after the original anonymous release:
+
+1. PickCube pretraining on 50 new Panda demonstrations, disjoint from the
+   target Panda-50 set and generated from the exact simulator scene seeds of
+   the primary Random-XArm6 source subset. The training schedule remains
+   20,000 source updates followed by 5,000 target updates.
+2. PushCube Panda-only training for 25,000 uninterrupted updates, plus a branch
+   from each 20,000-update checkpoint with a fresh optimizer for another 5,000
+   updates. Intermediate checkpoints use 20 fixed diagnostic scenes; final
+   endpoints use the same 50-scene protocol as the paper.
+
+Run these checks from the release root with Python 3.10 or later:
+
+```sh
+python scripts/analyze_review_controls.py
+python scripts/verify_review_control_results.py
+python scripts/plot_review_controls.py
+```
+
+The verifier independently checks all 36 raw evaluation files and their hashes.
+Sanitized launch and checkpoint configurations remain under
+`configs/review_controls/`; policy weights, trajectories and local cleanup
+records are not distributed.

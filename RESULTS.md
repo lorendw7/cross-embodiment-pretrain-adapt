@@ -23,6 +23,43 @@ Each run uses 50 evaluation scenes. These ranges describe seed variation.
 | PushCube | [Summary](docs/results/pushcube_pretrain_adapt_summary.json) | `scripts/analyze_pushcube_pretrain_adapt.py` |
 | Within-seed method differences | [Contrasts](docs/results/transfer_contrasts.json) | `scripts/analyze_transfer_contrasts.py` |
 
+## Post-review control experiments
+
+This release contains 36 independently verified evaluation files for two
+diagnostic controls. Their [aggregate report](docs/results/review_controls_summary.json)
+and [independent hash and outcome audit](docs/results/review_controls_verification.json)
+are included with the raw evaluations.
+
+For PickCube, pretraining on 50 additional Panda demonstrations that are
+disjoint from the Panda-50 adaptation set but scene-matched to the primary
+Random-XArm6 subset gives:
+
+| Evaluation | Seed 1000 | Seed 1001 | Seed 1002 | Mean |
+|---|---:|---:|---:|---:|
+| Original scenes | 70 | 66 | 72 | 69.3 |
+| Confirmation scenes | 86 | 86 | 84 | 85.3 |
+
+Random XArm6 gives 76.0% and 89.3% on the same evaluations. The disjoint
+same-embodiment control closes most of the gap from the repeated-data
+Panda-only baseline. The XArm6 margin is 6.7 and 4.0 percentage points on
+average and has the same direction for all three paired seeds, but one source
+subset and three seeds do not establish a general morphology benefit.
+
+For PushCube, the 50-scene final means are:
+
+| Target-only schedule | Mean success |
+|---|---:|
+| Uninterrupted Panda-only, 25,000 updates | 65.3 |
+| Panda-only, reset optimizer at 20,000 then train 5,000 | 66.7 |
+| Original Panda-only 20,000 + 5,000 control | 67.3 |
+| Scratch, 5,000 updates | 76.7 |
+
+The reset and uninterrupted endpoints are similar, so the optimizer reset is
+not the main explanation for the PushCube shortfall. Random XArm6 pretraining
+at 70.0% is above both comparable long Panda-only diagnostics but below short
+Scratch. The evidence therefore does not support source-induced negative
+transfer; it points to training duration and optimization dynamics.
+
 ## What the comparisons establish
 
 Random improves the PickCube mean over both target-only references. The
@@ -33,9 +70,10 @@ target-only references, while rankings against geometric selection vary.
 ![Random subset variability](docs/figures/pickcube_random_subset_variability.png)
 
 On PushCube, Random is 6.7 percentage points below Scratch and 2.7 points
-above Panda-only. Panda-only also finishes below Scratch. The available
-controls establish an endpoint comparison and leave the roles of training
-duration, stage transition and source embodiment unresolved.
+above the original Panda-only control. The post-review schedule diagnostics
+show that optimizer reset is not the main cause and that Random is not worse
+than comparable long Panda-only training. Training duration and non-monotonic
+optimization remain important qualifications to the short-Scratch comparison.
 
 ![PushCube success rates](docs/figures/pushcube_pretrain_adapt.png)
 

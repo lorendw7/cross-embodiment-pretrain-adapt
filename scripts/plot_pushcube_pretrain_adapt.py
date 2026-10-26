@@ -20,13 +20,13 @@ CONDITIONS = (
     "dtw_shortlist_coverage",
 )
 LABELS = (
-    "Scratch",
-    "Panda-only\nmatched compute",
-    "Random",
-    "Closest-DTW",
-    "Coverage",
-    "DTW shortlist\n+ Random",
-    "DTW shortlist\n+ Coverage",
+    "Target only\n5k updates",
+    "Same Panda data\n25k updates",
+    "Random\nXArm6",
+    "Similar\nXArm6",
+    "Coverage\nXArm6",
+    "Similar shortlist\n+ Random",
+    "Similar shortlist\n+ Coverage",
 )
 COLORS = ("0.72", "C0", "C1", "C2", "C3", "C4", "C5")
 
@@ -53,7 +53,7 @@ def main():
         )
 
     axis.set_xticks(positions, LABELS)
-    axis.set_ylabel("Panda PushCube success rate")
+    axis.set_ylabel("PushCube success rate")
     axis.yaxis.set_major_formatter(PercentFormatter(1.0))
     axis.set_ylim(0.0, 1.0)
     axis.grid(axis="y", alpha=0.22)
