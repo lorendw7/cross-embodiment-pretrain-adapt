@@ -128,7 +128,7 @@ def main() -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
     figure.savefig(output.with_suffix(".png"), dpi=220, bbox_inches="tight")
     figure.savefig(output.with_suffix(".pdf"), bbox_inches="tight")
-    paper_output = ROOT / "paper/icras-2027-template/figures/review_controls.pdf"
+    paper_output = ROOT / "paper/acirs-2027-template/figures/review_controls.pdf"
     print("wrote", output.with_suffix(".png"))
     print("wrote", output.with_suffix(".pdf"))
     if paper_output.parent.exists():
