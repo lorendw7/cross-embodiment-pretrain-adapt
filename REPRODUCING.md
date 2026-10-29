@@ -24,6 +24,7 @@ python -m pip install -r requirements-figures.txt
 python scripts/plot_pickcube_variability.py
 python scripts/plot_pushcube_pretrain_adapt.py
 python scripts/plot_review_controls.py
+python scripts/plot_pushcube_random_subset_variability.py
 ```
 
 Outputs are written to `docs/figures/`. Plotting requires NumPy and Matplotlib.
@@ -117,3 +118,26 @@ The verifier independently checks all 36 raw evaluation files and their hashes.
 Sanitized launch and checkpoint configurations remain under
 `configs/review_controls/`; policy weights, trajectories and local cleanup
 records are not distributed.
+
+## 6. Clean PushCube replication and StackCube gates
+
+The clean PushCube regenerated-pool replication can be recomputed with the
+standard library:
+
+```sh
+python scripts/analyze_pushcube_random_subsets.py
+python scripts/verify_pushcube_random_subset_results.py
+```
+
+The quickstart independently recounts the two StackCube capability files using
+only the standard library. Full milestone geometry verification requires NumPy:
+
+```sh
+python -m pip install numpy
+python scripts/verify_stackcube_eval_results.py docs/results/stackcube_learnability_s1000.json --expected-seed0 20000
+python scripts/verify_stackcube_eval_results.py docs/results/stackcube_repair050_s1000.json --expected-seed0 30000
+```
+
+The saved training-provenance reports contain checkpoint/configuration hashes,
+but the approximately 999 MB model files are not distributed. StackCube is a
+stopped Panda capability check, not a completed cross-embodiment experiment.

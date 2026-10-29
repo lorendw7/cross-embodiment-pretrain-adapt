@@ -60,6 +60,38 @@ at 70.0% is above both comparable long Panda-only diagnostics but below short
 Scratch. The evidence therefore does not support source-induced negative
 transfer; it points to training duration and optimization dynamics.
 
+## Clean PushCube Random-subset replication
+
+A separate regenerated 161-scene candidate pool was used to construct three
+Random-50 subsets. All nine pretrain-adapt-evaluate chains passed independent
+data and numerical audits.
+
+| Subset | Seed-level success rates | Mean |
+|---|---|---:|
+| Random-0 | 68, 68, 68 | 68.0 |
+| Random-1 | 66, 62, 66 | 64.7 |
+| Random-2 | 62, 66, 66 | 64.7 |
+
+The 3.33-point spread supports limited subset sensitivity within this clean
+pool. This replication is labelled separately and is never pooled with the
+original PushCube matrix or six invalidated earlier repetition files.
+
+## StackCube capability gates
+
+Two single-seed Panda-only pilots tested whether the existing state-based
+Diffusion Policy pipeline could learn held-out StackCube scenes before any
+formal XArm6-to-Panda transfer matrix was admitted.
+
+| Pilot | Grasp | Lift | Placement | Ever-success | Final-step success |
+|---|---:|---:|---:|---:|---:|
+| 20 demonstrations | 19/50 | 4/50 | 0/50 | 0/50 | 0/50 |
+| 50-demonstration repair | 38/50 | 12/50 | 4/50 | 1/50 | 0/50 |
+
+Both failed the frozen 10/50 final-success continuation gate, so the formal
+StackCube matrix did not run. These results do not isolate model capacity and
+do not test cross-embodiment pretraining because neither pilot contains an
+XArm6 source stage.
+
 ## What the comparisons establish
 
 Random improves the PickCube mean over both target-only references. The
@@ -81,9 +113,11 @@ The confirmation scenes come from the same distribution and evaluate the
 same policies. They were added after the shortlist methods were designed
 from the original PickCube results. The evaluation sets are reported
 separately. The 63 primary evaluation records comprise 7 conditions x 3
-training seeds x 3 task/evaluation settings. Six additional Random-subset
-records bring the package total to 69; each contains 50 episode outcomes.
+training seeds x 3 task/evaluation settings. Six additional PickCube
+Random-subset records and nine clean PushCube replication records bring the
+package main-study total to 78; each contains 50 episode outcomes. The two
+separate StackCube capability files add 100 episodes.
 
 The independently trained policies are the training replicates. Shared
 scenes, reused checkpoints and method comparisons retain their dependence;
-the 3,450 recorded episodes are not 3,450 independent training runs.
+the recorded episodes are not independent training runs.

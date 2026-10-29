@@ -96,7 +96,17 @@ def main():
     expected = [(condition, seed) for condition in CONDITIONS for seed in TRAIN_SEEDS]
     paths = {key: result_path(*key) for key in expected}
     actual = set(RESULTS.glob(f"pushcube_pretrain_adapt_*_step{STEP:06d}.json"))
-    extras = sorted(path.name for path in actual - set(paths.values()))
+    supplemental = {
+        RESULTS / f"pushcube_pretrain_adapt_random_seed{subset}_s{seed}_step{STEP:06d}.json"
+        for subset in (1, 2)
+        for seed in TRAIN_SEEDS
+    }
+    supplemental |= {
+        RESULTS / f"pushcube_pretrain_adapt_rerun_random_seed{subset}_s{seed}_step{STEP:06d}.json"
+        for subset in (0, 1, 2)
+        for seed in TRAIN_SEEDS
+    }
+    extras = sorted(path.name for path in actual - set(paths.values()) - supplemental)
     require(not extras, f"unexpected PushCube results: {extras}")
 
     checked = {}

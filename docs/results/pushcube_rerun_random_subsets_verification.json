@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "protocol": "regenerated_pool_independent_replication",
+  "paper_use": "protocol_only_until_9_of_9_result_audit",
+  "candidate_count": 161,
+  "target_overlap_count": 0,
+  "methods": {
+    "random_seed0": {
+      "selection_sha256": "f12e45d9a301938d1e2ab01315e9527c1eb4ee5326e365ec439d0906c5548086",
+      "episodes": 50,
+      "frames": 5088,
+      "bad_frames": 0,
+      "maximum_difference": 0.0
+    },
+    "random_seed1": {
+      "selection_sha256": "3af2403deef06451269853866b775c7ab7a11f189e99a929e746fddc784d5467",
+      "episodes": 50,
+      "frames": 5181,
+      "bad_frames": 0,
+      "maximum_difference": 0.0
+    },
+    "random_seed2": {
+      "selection_sha256": "e226f2265a87e250a152d1e5217d6c9d47c17ec6d47facd624aa5ca3de22e4c6",
+      "episodes": 50,
+      "frames": 5248,
+      "bad_frames": 0,
+      "maximum_difference": 0.0
+    }
+  }
+}

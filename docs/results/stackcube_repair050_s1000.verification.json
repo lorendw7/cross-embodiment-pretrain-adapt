@@ -1,0 +1,10 @@
+{
+  "result": "/workspace/code/docs/results/stackcube_repair050_s1000.json",
+  "integrity_passed": true,
+  "failures": [],
+  "final_successes": 0,
+  "ever_successes": 1,
+  "episodes": 50,
+  "minimum_final_successes": 10,
+  "continuation_gate_passed": false
+}

@@ -24,6 +24,12 @@ for 5,000 updates. Seven conditions are evaluated across three training seeds.
 - On PushCube, uninterrupted Panda-only training for 25,000 updates reaches
   65.3%, while resetting the optimizer at 20,000 updates reaches 66.7%.
   These controls do not support source-induced negative transfer.
+- A separate clean PushCube replication over three regenerated Random-50
+  subsets has means of 68.0%, 64.7%, and 64.7%; it is not pooled with the
+  original matrix.
+- Two audited Panda StackCube capability pilots score 0/50 final-step success.
+  The 50-demo repair reaches 1/50 ever-success; no XArm6 pretraining condition
+  ran, so these are capability gates rather than transfer results.
 
 See [all results and their interpretation](RESULTS.md).
 
@@ -46,11 +52,12 @@ summaries and paired contrasts from the retained episode outcomes.
 Expected final line:
 
 ```text
-PASS: all packaged hashes match; 69 main-study and 36 control evaluations reproduced.
+PASS: all packaged hashes match; 78 main-study, 36 control, and 2 StackCube capability evaluations reproduced.
 ```
 
-The package contains 4,530 episode records: 3,450 from the main study and
-1,080 from the two controls. The main study represents 48 adaptation
+The package contains 5,080 episode records: 3,900 from the main study and
+clean PushCube replication, 1,080 from the two controls, and 100 from the two
+StackCube capability evaluations. The original main study represents 48 adaptation
 checkpoints; the second PickCube evaluation reuses the primary checkpoints.
 [Reproduction instructions](REPRODUCING.md) explain the environment, figures,
 training sources and data requirements. The post-review controls are included
@@ -64,7 +71,7 @@ evaluation files and their sanitized run configurations.
 | `reproduce.py` | Integrity check and numerical reproduction entry point |
 | `RESULTS.md` | Results, comparisons and links to machine-readable evidence |
 | `REPRODUCING.md` | Figure commands, protocol and retraining requirements |
-| `docs/results/evals/` | Per-episode outcomes and evaluation settings |
+| `docs/results/evals/` | Per-episode main-study, control and clean-replication outcomes |
 | `docs/results/` | Summaries, contrasts, fixed subset and split lists |
 | `docs/figures/` | Main result figures and Random-subset comparison |
 | `configs/runs/` | 90 retained main-study training-stage configurations and preprocessing statistics |

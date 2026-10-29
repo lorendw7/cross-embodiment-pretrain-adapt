@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "failures": [],
+  "run": "/workspace/runs/stackcube_repair050_s1000",
+  "launch_git_commit": "5d6e412",
+  "git_note": "-dirty is the documented WSL CRLF false positive fixed after this launch",
+  "training_step": 20000,
+  "launcher_log_present": false,
+  "final_loss": 0.005,
+  "final_gradient_norm": 0.172,
+  "files": {
+    "launch.json": {
+      "bytes": 2004,
+      "sha256": "0a0dc152ada0fbf7a7bbc5b5a07626422e2e56215f94f0865aa07dc08fab70bc"
+    },
+    "train.log": {
+      "bytes": 1485943,
+      "sha256": "c3d06624afb69159649226776cce48739e0a3afb2cc3881daf6df2c18e2cae5e"
+    },
+    "lerobot/checkpoints/020000/pretrained_model/model.safetensors": {
+      "bytes": 999485348,
+      "sha256": "45c278d1b12b4593b90b76ecf61e73c5c53801caa937907dce1a293775a72cff"
+    },
+    "lerobot/checkpoints/020000/pretrained_model/config.json": {
+      "bytes": 2072,
+      "sha256": "c07caf6b6f15933549791fda0609ca0373bb88b6630da153b741dc965201f18d"
+    },
+    "lerobot/checkpoints/020000/pretrained_model/train_config.json": {
+      "bytes": 6734,
+      "sha256": "42c8ef76d733c5fc7026b0ace9807134f1731d418e46997a3647538cc2bee76f"
+    },
+    "lerobot/checkpoints/020000/pretrained_model/policy_preprocessor_step_3_normalizer_processor.safetensors": {
+      "bytes": 7700,
+      "sha256": "9b92e55a445d97e1d96a0cceaed65f036cace6dc0a8b653b937cb1b09120236f"
+    },
+    "lerobot/checkpoints/020000/pretrained_model/policy_postprocessor_step_0_unnormalizer_processor.safetensors": {
+      "bytes": 7700,
+      "sha256": "9b92e55a445d97e1d96a0cceaed65f036cace6dc0a8b653b937cb1b09120236f"
+    }
+  }
+}
