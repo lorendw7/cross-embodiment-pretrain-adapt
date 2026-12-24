@@ -14,7 +14,7 @@ RESULT_VERIFICATION = (
     ROOT / "docs/results/pushcube_rerun_random_subset_results_verification.json"
 )
 OUTPUT = ROOT / "docs/figures/pushcube_rerun_random_subset_variability"
-PAPER = ROOT / "paper/acirs-2027-template/figures/pushcube_rerun_random_subset_variability.pdf"
+PAPER = ROOT / "paper/figures/pushcube_rerun_random_subset_variability.pdf"
 METHODS = ("random_seed0", "random_seed1", "random_seed2")
 LABELS = ("Regenerated pool (seed 0)", "Regenerated pool (seed 1)", "Regenerated pool (seed 2)")
 COLORS = ("#4c78a8", "#f58518", "#54a24b")
