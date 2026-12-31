@@ -1,0 +1,98 @@
+{
+  "protocol_id": "compact_failure_analysis_v1",
+  "interpretation": "Small deterministic qualitative sample; counts are not population failure-rate estimates.",
+  "summary": {
+    "pickcube": {
+      "scratch": {
+        "counts": {
+          "approach": 0,
+          "grasp": 1,
+          "lift_or_move": 1,
+          "goal_completion": 7,
+          "success": 1
+        },
+        "episodes": 10,
+        "failures": 9
+      },
+      "random": {
+        "counts": {
+          "approach": 0,
+          "grasp": 0,
+          "lift_or_move": 0,
+          "goal_completion": 0,
+          "success": 10
+        },
+        "episodes": 10,
+        "failures": 0
+      },
+      "closest_dtw": {
+        "counts": {
+          "approach": 0,
+          "grasp": 0,
+          "lift_or_move": 0,
+          "goal_completion": 1,
+          "success": 9
+        },
+        "episodes": 10,
+        "failures": 1
+      },
+      "coverage": {
+        "counts": {
+          "approach": 0,
+          "grasp": 0,
+          "lift_or_move": 1,
+          "goal_completion": 1,
+          "success": 8
+        },
+        "episodes": 10,
+        "failures": 2
+      }
+    },
+    "pushcube": {
+      "scratch": {
+        "counts": {
+          "approach": 1,
+          "contact": 0,
+          "directed_movement": 0,
+          "goal_completion": 0,
+          "success": 9
+        },
+        "episodes": 10,
+        "failures": 1
+      },
+      "random": {
+        "counts": {
+          "approach": 0,
+          "contact": 0,
+          "directed_movement": 0,
+          "goal_completion": 1,
+          "success": 9
+        },
+        "episodes": 10,
+        "failures": 1
+      },
+      "closest_dtw": {
+        "counts": {
+          "approach": 0,
+          "contact": 0,
+          "directed_movement": 0,
+          "goal_completion": 1,
+          "success": 9
+        },
+        "episodes": 10,
+        "failures": 1
+      },
+      "coverage": {
+        "counts": {
+          "approach": 2,
+          "contact": 0,
+          "directed_movement": 0,
+          "goal_completion": 0,
+          "success": 8
+        },
+        "episodes": 10,
+        "failures": 2
+      }
+    }
+  }
+}

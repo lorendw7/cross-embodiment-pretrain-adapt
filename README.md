@@ -1,7 +1,11 @@
 # Cross-Embodiment Pretraining and Demonstration Selection
 
-Companion materials for **Task-Dependent Benefits of Cross-Embodiment
-Pretraining: A Controlled Study of Geometric Demonstration Selection**.
+Companion materials for our ICRCA 2027 paper, accepted under the title
+**Geometric Demonstration Selection for Cross-Embodiment Pretraining: A
+Controlled Study**. Earlier review versions of this study were titled
+*Task-Dependent Benefits of Cross-Embodiment Pretraining: A Controlled Study
+of Geometric Demonstration Selection*. Citation details will be added when the
+proceedings are published.
 
 We study XArm6-to-Panda transfer on ManiSkill PickCube and PushCube with
 state-based Diffusion Policy. Each source method selects 50 demonstrations,
@@ -49,6 +53,10 @@ Python 3.10+ is sufficient. This command needs no GPU, downloads or extra
 packages. It checks file hashes and independently regenerates the reported
 summaries and paired contrasts from the retained episode outcomes.
 
+Run it on Linux or WSL, where it was tested. On native Windows, Python writes
+the regenerated text files with CRLF line endings, so the final byte comparison
+fails; restore the files afterwards with `git checkout -- docs/results`.
+
 Expected final line:
 
 ```text
@@ -72,7 +80,7 @@ evaluation files and their sanitized run configurations.
 | `RESULTS.md` | Results, comparisons and links to machine-readable evidence |
 | `REPRODUCING.md` | Figure commands, protocol and retraining requirements |
 | `docs/results/evals/` | Per-episode main-study, control and clean-replication outcomes |
-| `docs/results/` | Summaries, contrasts, fixed subset and split lists |
+| `docs/results/` | Summaries, contrasts, fixed subset and split lists, selected-set composition, the New Panda-50 episode manifest, Coverage stability and the failure-stage sample |
 | `docs/figures/` | Main result figures and Random-subset comparison |
 | `configs/runs/` | 90 retained main-study training-stage configurations and preprocessing statistics |
 | `configs/review_controls/` | 12 sanitized control-run records and checkpoint configurations |
